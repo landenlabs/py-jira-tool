@@ -41,3 +41,7 @@ names.
 
 Reassigning transitioned tickets (e.g. to Joao Burcio) and stamping a
 fix version are planned follow-ups, not yet implemented.
+
+## License
+
+Apache 2.0 © [LanDen Labs](https://github.com/landenlabs) 2026
