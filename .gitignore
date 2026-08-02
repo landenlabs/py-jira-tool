@@ -8,6 +8,17 @@ __pycache__/
 .claude/
 .claude/**
 
+.legacy
+.legacy/**
+ 
+# Translations
+*.mo
+*.pot
+
+# PyBuilder
+.pybuilder/
+target/
+
 # Environments
 .env
 .envrc
@@ -17,6 +28,10 @@ venv/
 ENV/
 env.bak/
 venv.bak/
+tmp/
+.idea/
 
 # PyPI configuration file
 .pypirc
+
+PROFILE_DIR/
