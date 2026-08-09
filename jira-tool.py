@@ -26,7 +26,7 @@ from PyQt6.QtWidgets import (
     QTableWidgetItem, QVBoxLayout, QWidget,
 )
 
-from version import __version__
+VERSION = "v1.00.00"
 
 try:
     import keyring
@@ -462,7 +462,7 @@ class CheckBoxHeader(QHeaderView):
 class MainWindow(QMainWindow):
     def __init__(self):
         super().__init__()
-        self.setWindowTitle(f"Jira Review -> QA Tool v{__version__}")
+        self.setWindowTitle(f"Jira Review -> QA Tool {VERSION}")
         self.resize(900, 500)
 
         self.settings = QSettings(ORG, APP)
