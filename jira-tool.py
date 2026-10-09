@@ -808,9 +808,11 @@ class MainWindow(QMainWindow):
         log_path = os.path.join(self.settings.value("repo_path", os.getcwd()), LOG_FILE_NAME)
         lines = [f"==== {datetime.now().strftime('%Y-%m-%d %H:%M:%S')} ===="]
         lines.append(f"Transition to '{to_status}', assignee '{qa_assignee}', fix version '{fix_version}'")
+        now = datetime.now()
+        changed = f"{now.strftime('%b')} {now.day}, {now.year}"
         for key in keys:
             error = results.get(key)
-            lines.append(f"  {key}: {'FAILED - ' + error if error else 'OK'}")
+            lines.append(f"  {key}: FAILED - {error}" if error else f"  {key}, {fix_version}, {changed}")
         lines.append("")
         try:
             with open(log_path, "a", encoding="utf-8") as f:
